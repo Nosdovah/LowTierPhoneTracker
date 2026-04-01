@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "hexstrike-ai": {
+            "command": "C:\\Users\\raiha\\Documents\\Kuliah\\Universitas Pakuan\\Personal Project\\PhoneTracker\\hexstrike-ai-community-edition\\venv\\Scripts\\python.exe",
+            "args": [
+                "C:\\Users\\raiha\\Documents\\Kuliah\\Universitas Pakuan\\Personal Project\\PhoneTracker\\hexstrike-ai-community-edition\\hexstrike_mcp.py",
+                "--server",
+                "http://127.0.0.1:8888"
+            ]
+        }
+    }
+}
