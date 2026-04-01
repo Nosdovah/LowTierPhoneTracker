@@ -534,6 +534,13 @@ python3 hexstrike_server.py
 - **PerformanceMonitor** - System optimization
 - **ParameterOptimizer** - Context-aware optimization
 - **GracefulDegradation** - Fault-tolerant operation
+- **Amass** - Advanced subdomain enumeration and OSINT gathering
+- **Subfinder** - Fast passive subdomain discovery with API integration
+- **Phone Lookup** – 🆕 Comprehensive metadata extraction for phone numbers, including carrier details, line type, and international formatting.
+- **IP Address Lookup** – 🆕 Detailed geolocation and network intelligence for IPv4/IPv6 addresses, including ISP, ASN, and organizational data.
+- **Coordinate Detector** – 🆕 Precise geographical mapping and proximity analysis based on latitude/longitude inputs for physical reconnaissance.
+- **Hakrawler** - Fast web endpoint discovery and crawling
+- **HTTPx** - Fast and multi-purpose HTTP toolkit with technology detection
 
 </details>
 
